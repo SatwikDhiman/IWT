@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+
+    <h2>Online Student Registration Form</h2>
+    <form action="/submit_registration" method="POST">
+        
+        <p>
+            <label>Full Name:</label><br>
+            <input type="text" name="fullname">
+        </p>
+        
+        <p>
+            <label>Password:</label><br>
+            <input type="password" name="student_password">
+        </p>
+
+        <p>
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other
+        </p>
+
+        <p>
+            <label>Select Department:</label><br>
+            <select name="department">
+                <option value="cs">Computer Science</option>
+                <option value="it">Information Technology</option>
+                <option value="ece">Electronics</option>
+                <option value="mech">Mechanical</option>
+            </select>
+        </p>
+
+        <p>
+            <label>Extracurricular Interests:</label><br>
+            <input type="checkbox" name="interest" value="sports"> Sports
+            <input type="checkbox" name="interest" value="music"> Music
+            <input type="checkbox" name="interest" value="coding"> Coding Club
+        </p>
+
+        <p>
+            <label>Permanent Adress:</label><br>
+            <textarea name="bio" rows="5" cols="40"></textarea>
+        </p>
+
+        <p>
+            <button type="submit">Register Now</button>
+            <button type="reset">Clear Form</button>
+        </p>
+
+    </form>
+
+</body>
+</html>
