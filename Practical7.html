@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal Dashboard</title>
+</head>
+<body>
+
+    <header>
+        <h1>Chitkara University Student Portal</h1>
+        <nav>
+            <a href="#dashboard">Dashboard</a> | 
+            <a href="#courses">My Courses</a> | 
+            <a href="#profile">Profile Settings</a> | 
+            <a href="#support">Help & Support</a>
+        </nav>
+    </header>
+    
+    <hr>
+
+    <section id="notifications">
+        <h3>Alerts & Notifications</h3>
+        <p><strong>Success:</strong> Your assignment for "Web Development 101" has been submitted successfully!</p>
+        <p><strong>Warning:</strong> Term fees are due by the end of this week.</p>
+    </section>
+
+    <hr>
+
+    <main>
+        
+        <section id="dashboard">
+            <h2>Welcome Back, Sanchit Darlingg!</h2>
+            <p>Current Semester: Fall 2026</p>
+            <p>Overall Attendance: 92%</p>
+            <button type="button">Download ID Card</button>
+        </section>
+
+        <hr>
+
+        <section id="courses">
+            <h2>Your Active Courses</h2>
+            <ul>
+                <li>Introduction to HTML</li>
+                <li>Advanced Styling and Responsive Design</li>
+                <li>Animations, Bootstrap and Deployment</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="support">
+            <h2>Contact Student Support Desk</h2>
+            <form action="#" method="POST">
+                
+                <p>
+                    <label for="topic">Choose Topic:</label><br>
+                    <select id="topic" name="topic">
+                        <option value="tech">Technical Issue</option>
+                        <option value="fees">Tuition & Fees</option>
+                        <option value="exam">Exam Scheduling</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="details">Describe your issue:</label><br>
+                    <textarea id="details" name="details" rows="5" cols="40" placeholder="Explain your problem here..."></textarea>
+                </p>
+
+                <p>
+                    <input type="submit" value="Submit Ticket">
+                    <input type="reset" value="Reset Form">
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University Portal Network. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
